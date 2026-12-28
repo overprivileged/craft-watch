@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-28",
+  "apps": [
+    {
+      "repo": "storytold/artcraft",
+      "ok": true,
+      "commits_30d": 18,
+      "prs_open": 203,
+      "issues_open": 814,
+      "releases_30d": 0,
+      "latest": "artcraft-v0.41.1"
+    },
+    {
+      "repo": "storytold/photocraft",
+      "ok": true,
+      "commits_30d": 26197,
+      "prs_open": 2157,
+      "issues_open": 7099,
+      "releases_30d": 16,
+      "latest": "v0.24.6-nightly.20261225.51728791796.1.g3d27be07e0fa"
+    },
+    {
+      "repo": "storytold/filmcraft",
+      "ok": true,
+      "commits_30d": 3122,
+      "prs_open": 1319,
+      "issues_open": 1811,
+      "releases_30d": 21,
+      "latest": "v0.21.1-nightly.20261226.51887914597.1.g4ef95a732e82"
+    },
+    {
+      "repo": "storytold/pdfcraft",
+      "ok": true,
+      "commits_30d": 2026,
+      "prs_open": 2012,
+      "issues_open": 2873,
+      "releases_30d": 15,
+      "latest": "v0.23.2-nightly.20261225.51752527494.1.g5843caa8a976"
+    },
+    {
+      "repo": "storytold/effectcraft",
+      "ok": true,
+      "commits_30d": 2600,
+      "prs_open": 709,
+      "issues_open": 936,
+      "releases_30d": 24,
+      "latest": "v0.27.0-nightly.20261226.51881104258.1.g7433b23e9f4e"
+    },
+    {
+      "repo": "storytold/figcraft",
+      "ok": true,
+      "commits_30d": 2733,
+      "prs_open": 299,
+      "issues_open": 278,
+      "releases_30d": 14,
+      "latest": "v0.21.0-nightly.20261225.51806783399.1.gc728e39d7a57"
+    },
+    {
+      "repo": "storytold/lightcraft",
+      "ok": true,
+      "commits_30d": 5600,
+      "prs_open": 606,
+      "issues_open": 1143,
+      "releases_30d": 15,
+      "latest": "v0.24.0-nightly.20261227.52055182282.1.g1a4ee986059b"
+    },
+    {
+      "repo": "storytold/vectorcraft",
+      "ok": true,
+      "commits_30d": 29367,
+      "prs_open": 340,
+      "issues_open": 935,
+      "releases_30d": 10,
+      "latest": "v0.27.0-nightly.20261226.51996635963.1.g3b552152b099"
+    },
+    {
+      "repo": "storytold/designcraft",
+      "ok": true,
+      "commits_30d": 3784,
+      "prs_open": 468,
+      "issues_open": 1239,
+      "releases_30d": 25,
+      "latest": "v0.23.0-nightly.20261227.52039149423.1.gcde67fbbbfc2"
+    },
+    {
+      "repo": "storytold/wordcraft",
+      "ok": true,
+      "commits_30d": 3577,
+      "prs_open": 1810,
+      "issues_open": 2875,
+      "releases_30d": 30,
+      "latest": "v0.22.0-nightly.20261227.52072337923.1.gb7252ea96902"
+    },
+    {
+      "repo": "storytold/gridcraft",
+      "ok": true,
+      "commits_30d": 895,
+      "prs_open": 1299,
+      "issues_open": 1638,
+      "releases_30d": 22,
+      "latest": "v0.20.0-nightly.20261227.52051118641.1.gd9eafe113e20"
+    },
+    {
+      "repo": "storytold/deckcraft",
+      "ok": true,
+      "commits_30d": 832,
+      "prs_open": 530,
+      "issues_open": 675,
+      "releases_30d": 26,
+      "latest": "v0.21.0"
+    },
+    {
+      "repo": "storytold/cadcraft",
+      "ok": true,
+      "commits_30d": 3529,
+      "prs_open": 555,
+      "issues_open": 777,
+      "releases_30d": 28,
+      "latest": "v0.22.1-nightly.20261227.52033395503.1.g9b81d8a606f2"
+    },
+    {
+      "repo": "storytold/soundcraft",
+      "ok": true,
+      "commits_30d": 6278,
+      "prs_open": 447,
+      "issues_open": 760,
+      "releases_30d": 22,
+      "latest": "v0.21.0-nightly.20261227.52063281721.1.g3f9992e5daae"
+    },
+    {
+      "repo": "storytold/AniCraft",
+      "ok": true,
+      "commits_30d": 317,
+      "prs_open": 100,
+      "issues_open": 250,
+      "releases_30d": 19,
+      "latest": "v0.3.0-nightly.20261227.52030459481.1.g411aee74c584"
+    },
+    {
+      "repo": "storytold/craft-launcher",
+      "ok": true,
+      "commits_30d": 1085,
+      "prs_open": 306,
+      "issues_open": 777,
+      "releases_30d": 10,
+      "latest": "v0.21.3"
+    },
+    {
+      "repo": "storytold/texturecraft",
+      "ok": true,
+      "commits_30d": 1502,
+      "prs_open": 246,
+      "issues_open": 304,
+      "releases_30d": 18,
+      "latest": "v0.7.4-nightly.20261225.51736802140.1.gb7ce09a04766"
+    },
+    {
+      "repo": "storytold/craft-anything",
+      "ok": true,
+      "commits_30d": 764,
+      "prs_open": 290,
+      "issues_open": 433,
+      "releases_30d": 23,
+      "latest": "v0.7.0-nightly.20261227.52075660328.1.gfa670de076be"
+    },
+    {
+      "repo": "tangency-labs/solidcraft",
+      "ok": true,
+      "commits_30d": 50053,
+      "prs_open": 2192,
+      "issues_open": 6419,
+      "releases_30d": 58,
+      "latest": "v0.75.0"
+    },
+    {
+      "repo": "UCS-Care-Group/mailcraft",
+      "ok": true,
+      "commits_30d": 3381,
+      "prs_open": 207,
+      "issues_open": 548,
+      "releases_30d": 5,
+      "latest": "v0.19.0"
+    }
+  ]
+}
